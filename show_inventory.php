@@ -40,7 +40,10 @@ weekly order or even for counting purposes to see how much of each
 item we've gone through for the week. I'm only thinking of ideas that
 relate to me, but I'm sure there are a lot more practical uses for
 this method in other areas or personal or work life. Using PDO protects
-from SQL injection because of the prepared statements.
+from SQL injection because of the prepared statements. We can set
+specific data types so that if an attacker passes the wrong data type
+to overwrite your database, the database itself will correct what was
+entered into the correct data type.
 */
 
 ?>
